@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev)",
+      "Bash(npm run lint)",
+      "Bash(npm test)",
+      "Bash(npx vitest run *)",
+      "Bash(npx prisma generate)",
+      "Bash(npx prisma migrate dev)",
+      "Bash(npm run db:reset)",
+      "mcp__playwright"
+    ],
+    "deny": []
+  }
+}
