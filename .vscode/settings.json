@@ -1,0 +1,6 @@
+{
+    "github-actions.workflows.pinned.workflows": [
+        ".github/workflows/claude.yml",
+        ".github/workflows/claude-code-review.yml"
+    ]
+}
